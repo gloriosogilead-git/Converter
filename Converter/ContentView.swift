@@ -93,7 +93,7 @@ struct ContentView: View {
                     //Text(convertedNum, format: .number)
                 }
             }
-            .navigationTitle("Unit Cconvertt")
+            .navigationTitle("Unit Convert")
         }
     }
     
